@@ -82,3 +82,6 @@ Preview refresh: recipe ingredient units standardized — 2026-12-20 14:05 +03:0
 <!-- preview-refresh-20261220-english-dynamic-sections-and-scaling -->
 
 <!-- preview-refresh-20261220-serving-counts-comments-reset -->
+
+
+<!-- preview-refresh-20261220-serving-shopping-disqus-final -->
