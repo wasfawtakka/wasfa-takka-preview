@@ -69,3 +69,5 @@ Preview refresh: recipe ingredient units standardized — 2026-12-20 14:05 +03:0
 <!-- preview-refresh-20261220-maqluba-schema-sync -->
 
 <!-- preview-refresh-20261220-recipe-ingredient-audit -->
+
+<!-- preview-refresh-20261220-internal-english-translation-phase-1 -->
