@@ -49,3 +49,5 @@ Preview refresh: recipe ingredient units standardized — 2026-12-20 14:05 +03:0
 <!-- preview-repair-20261220-shopping-click-and-translation-followup -->
 
 <!-- preview-refresh-20261220-mobile-layout-shopping-language-game-cards -->
+
+<!-- preview-refresh-20261220-mobile-fix-commit-4ae4a5b1 -->
