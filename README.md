@@ -27,3 +27,5 @@ Preview refresh: recipe ingredient units standardized — 2026-12-20 14:05 +03:0
 <!-- preview-refresh-20261220q-final-homepage-fix -->
 
 <!-- preview-refresh-20261220r-homepage-root-cause-repair -->
+
+<!-- preview-refresh-20261220s-mobile-full-acceptance -->
