@@ -50,3 +50,5 @@ jobs:
 # Refresh preview after Haneeth first-load language and Negresco print/share fixes 2026-12-21
 # Refresh preview after incremental localization observer performance fix 2026-12-21
 # Refresh preview after removing redundant document-wide language panel observer 2026-12-21
+
+# Refresh preview after removing unused legacy catalog from shared script 2026-12-21
