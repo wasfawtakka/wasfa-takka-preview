@@ -52,3 +52,5 @@ jobs:
 # Refresh preview after removing redundant document-wide language panel observer 2026-12-21
 
 # Refresh preview after removing unused legacy catalog from shared script 2026-12-21
+
+# Refresh preview after homepage shared-script cache-buster update 2026-12-21
