@@ -45,3 +45,5 @@ jobs:
 # Refresh preview after language bootstrap and recent-card validation fixes 2026-12-21
 # Refresh preview after Qursan and Matazeez language, media, actions, and recent-history fixes 2026-12-21
 # Refresh preview after recipe metric translation, persistent language URLs, and English index links 2026-12-21
+
+# Refresh preview after Qursan first-paint language and metric label correction 2026-12-21
