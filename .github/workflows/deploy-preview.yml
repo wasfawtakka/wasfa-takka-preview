@@ -35,3 +35,5 @@ jobs:
           publish_branch: gh-pages
           publish_dir: ./site
           force_orphan: true
+
+# Refresh preview after adding Saudi Najdi qursan recipe 2026-12-21
