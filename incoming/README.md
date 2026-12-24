@@ -1,1 +1,1 @@
-# preview deploy trigger
+deploy search compact dec24
