@@ -1,3 +1,3 @@
 # Preview incoming
 
-Phase1 ck activation 2026-12-24.
+Phase2 cl activation 2026-12-24.
