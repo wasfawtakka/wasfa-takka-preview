@@ -1,1 +1,1 @@
-preview deploy trigger fridge ingredient index filters optimized images bz 2026-12-24
+preview deploy trigger phone check index cards intro subscribe taps 2026-12-24
