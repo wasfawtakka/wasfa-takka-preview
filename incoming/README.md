@@ -7,4 +7,4 @@ The 200 main-dish preview images therefore travel as base85 text in
 the preview-only loader in `assets/takka-plus.js`.
 When real image files are uploaded, remove that loader and the b85 folder.
 
-Deploy trigger 2026-12-24: cards-fix cache bu (design bb322e87).
+Deploy trigger 2026-12-24 images loader fix bv (dev 15579651).
