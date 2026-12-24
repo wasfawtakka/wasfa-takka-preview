@@ -1,1 +1,1 @@
-preview activation 2026-12-24 ci hero-platform-footer
+preview activation 2026-12-24 cj shop-menu-tools-header
