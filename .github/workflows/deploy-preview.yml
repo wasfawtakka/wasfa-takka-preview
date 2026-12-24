@@ -65,7 +65,7 @@ jobs:
           print('unpacked files total:', total)
           PY
           find site/recipes/images -type f | wc -l
-          ls site/recipes/images | head -50
+          ls site/recipes/images | sed -n '1,50p'
 
       - name: Publish preview to gh-pages
         uses: peaceiris/actions-gh-pages@v4
