@@ -1,6 +1,4 @@
 name: Deploy design preview
-# Refresh after design-branch fixes 2026-12-20
-# Refresh preview after adding the potato negresco recipe image 2026-12-21
 
 on:
   push:
@@ -28,6 +26,47 @@ jobs:
           ref: design/phase-1-home-refresh
           path: site
 
+      - name: Checkout preview repository (incoming packages)
+        uses: actions/checkout@v4
+        with:
+          path: preview-src
+
+      - name: Unpack incoming image packages into preview site
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, zipfile, glob, shutil
+          site = os.path.abspath('site')
+          zips = sorted(glob.glob('preview-src/incoming/*.zip'))
+          print('incoming packages:', zips)
+          total = 0
+          for zpath in zips:
+              stem = os.path.splitext(os.path.basename(zpath))[0]
+              with zipfile.ZipFile(zpath) as z:
+                  names = [n for n in z.namelist() if not n.endswith('/') and '__MACOSX' not in n]
+                  print(zpath, len(names), 'files; sample:', names[:5])
+                  for name in names:
+                      parts = [p for p in name.replace('\\', '/').split('/') if p not in ('', '.')]
+                      if not parts or '..' in parts:
+                          continue
+                      if 'recipes' in parts:
+                          rel = parts[parts.index('recipes'):]
+                      elif 'assets' in parts:
+                          rel = parts[parts.index('assets'):]
+                      elif parts[0] in ('images', stem):
+                          rel = ['recipes', 'images'] + parts[1:]
+                      else:
+                          rel = ['recipes', 'images'] + parts
+                      dest = os.path.join(site, *rel)
+                      os.makedirs(os.path.dirname(dest), exist_ok=True)
+                      with z.open(name) as src, open(dest, 'wb') as out:
+                          shutil.copyfileobj(src, out)
+                      total += 1
+          print('unpacked files total:', total)
+          PY
+          find site/recipes/images -type f | wc -l
+          ls site/recipes/images | head -50
+
       - name: Publish preview to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
@@ -35,22 +74,4 @@ jobs:
           publish_branch: gh-pages
           publish_dir: ./site
           force_orphan: true
-
-# Refresh preview after adding Saudi Najdi qursan recipe 2026-12-21
-# Refresh isolated preview after verified SEO, sitemap, and analytics fixes 2026-12-21
-# Refresh isolated preview after potato recipe schema correction 2026-12-21
-# Refresh preview after English recipe links and stale recent-history fix 2026-12-21
-# Refresh preview after final URL pattern correction 2026-12-21
-# Refresh preview after direct-language initialization and strict recent-card validation 2026-12-21
-# Refresh preview after language bootstrap and recent-card validation fixes 2026-12-21
-# Refresh preview after Qursan and Matazeez language, media, actions, and recent-history fixes 2026-12-21
-# Refresh preview after recipe metric translation, persistent language URLs, and English index links 2026-12-21
-
-# Refresh preview after Qursan first-paint language and metric label correction 2026-12-21
-# Refresh preview after Haneeth first-load language and Negresco print/share fixes 2026-12-21
-# Refresh preview after incremental localization observer performance fix 2026-12-21
-# Refresh preview after removing redundant document-wide language panel observer 2026-12-21
-
-# Refresh preview after removing unused legacy catalog from shared script 2026-12-21
-
-# Refresh preview after homepage shared-script cache-buster update 2026-12-21
+          enable_jekyll: false
