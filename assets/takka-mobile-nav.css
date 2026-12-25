@@ -1475,3 +1475,28 @@ section.group ul>li.wt-index-item{display:flex!important;align-items:center;gap:
 .wt-index-compact{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:.4rem 0 .8rem;font-weight:700}
 .wt-index-compact[hidden]{display:none}
 .wt-index-compact a,.wt-index-compact button{min-height:44px;display:inline-flex;align-items:center;padding:.35rem .8rem;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+
+/* gaps-close-dec25 (cz): device defects */
+html:not([data-theme="dark"]) body{--cz-gold:#7a5200}
+html:not([data-theme="dark"]) .eyebrow,html:not([data-theme="dark"]) .section-kicker,html:not([data-theme="dark"]) .breadcrumb,html:not([data-theme="dark"]) .meta{color:#6b4a00!important}
+html:not([data-theme="dark"]) a{color:#7a3b00}
+.wt-mobile-dock{position:fixed!important;z-index:10000!important;overflow:visible!important}
+.wt-mobile-dock .badge,.wt-mobile-dock [class*="badge"],.wt-mobile-dock [class*="count"]{position:absolute!important;top:2px!important;inset-inline-end:6px!important;max-width:2.2rem!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+.cz-collapsed{max-height:9.5rem!important;overflow:hidden!important;position:relative}
+.cz-filter-toggle{display:block;margin:.5rem auto;min-height:44px;padding:.45rem 1.1rem;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+@media(max-width:760px){
+ header,.wt-navbar{min-height:56px!important;box-sizing:border-box!important}
+ header button,.wt-navbar button{min-height:44px!important}
+ .filter-row,.chips,.toolbar{scrollbar-width:none;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 28px);mask-image:linear-gradient(to left,transparent 0,#000 28px)}
+}
+
+/* en-site-fix-dec25: summary pills must not become giant ovals with long
+   English text; equal grid cards in both directions. Bottom bar must not
+   hide the last lines: reserve safe space + scroll padding. */
+.wt-recipe-summary{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch}
+.wt-recipe-summary span{display:flex!important;align-items:center;justify-content:center;text-align:center;border-radius:14px!important;min-height:52px;height:100%;box-sizing:border-box;overflow-wrap:anywhere;line-height:1.45}
+@media(min-width:761px){.wt-recipe-summary{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}}
+.tp-btns{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:8px}
+.tp-btns button,.tp-btns a{display:flex!important;align-items:center;justify-content:center;text-align:center;height:100%;box-sizing:border-box;overflow-wrap:anywhere;line-height:1.4}
+html{scroll-padding-bottom:calc(7.5rem + env(safe-area-inset-bottom,0px))}
+@media(max-width:760px){body{padding-bottom:calc(10.5rem + env(safe-area-inset-bottom,0px))!important}main{padding-bottom:2rem}}
