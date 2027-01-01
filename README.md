@@ -133,3 +133,4 @@ redeploy kabsa 1798787323
 redeploy search 1798787851
 redeploy burger 1798788741
 redeploy crispy 1798789486
+redeploy muse 1798804423
