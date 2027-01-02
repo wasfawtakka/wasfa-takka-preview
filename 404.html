@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><script>document.write('<base href="'+(location.pathname.indexOf("/wasfa-takka-preview/")===0?"/wasfa-takka-preview/":"/")+'">')</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطأ 404: الصفحة مش موجودة | وصفة وتكة</title><meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EHTFY88718"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EHTFY88718');</script>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Segoe UI',Tahoma,Arial,sans-serif;background:#171008;color:#f5ead2;line-height:1.8;text-align:center;padding:6vh 20px 40px}
+main{max-width:26rem;margin:0 auto}.brand{font-size:1.5rem;font-weight:900;color:#f5ead2;text-decoration:none}.brand b{color:#e8b84b}
+.code{font-size:4.5rem;font-weight:900;color:#e8b84b;line-height:1.1;margin:28px 0 4px}h1{font-size:1.5rem;margin:6px 0}
+.btn{display:block;width:100%;min-height:50px;margin:12px 0;padding:11px 20px;border-radius:999px;border:1px solid #e8b84b;background:transparent;color:#e8b84b;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.main{background:linear-gradient(135deg,#f3c96b,#c98a1b);color:#2a1500;border:0}
+footer{margin-top:32px;color:#c9a86a;font-size:.85rem}</style></head>
+<body><main>
+<a class="brand" data-home href="./"><span data-en="Wasfa">وصفة</span> <b data-en="w Takka">وتكة</b></a>
+<div class="code">404</div>
+<h1 data-en="Page not found">الصفحة مش موجودة</h1>
+<p data-en="The link you opened is wrong or the page has moved.">الرابط اللي فتحته غلط أو الصفحة اتنقلت.</p>
+<button type="button" class="btn main" id="back" data-en="Go back">رجوع</button>
+<a class="btn" data-home href="./" data-en="Home page">الصفحة الرئيسية</a>
+<a class="btn" data-link href="recipes/index.html" data-en="Recipe index">فهرس الوصفات</a>
+<footer data-en="© 2027 Wasfa w Takka — All rights reserved">© 2027 وصفة وتكة — جميع الحقوق محفوظة</footer>
+</main>
+<script>(function(){var en=false;try{var q=new URLSearchParams(location.search).get('lang');en=q==='en'||(q!=='ar'&&localStorage.getItem('wt-language')==='en');}catch(e){}
+if(en){var d=document.documentElement;d.lang='en';d.dir='ltr';document.title='404: Page not found | Wasfa w Takka';[].forEach.call(document.querySelectorAll('[data-en]'),function(n){n.textContent=n.getAttribute('data-en')});[].forEach.call(document.querySelectorAll('[data-home],[data-link]'),function(a){a.href=a.getAttribute('href')+'?lang=en'});}
+document.getElementById('back').addEventListener('click',function(){var same=false;try{same=!!document.referrer&&new URL(document.referrer).host===location.host}catch(e){}if(same&&history.length>1)history.back();else location.href=document.querySelector('a[data-home]').href;});})();</script>
+</body></html>
